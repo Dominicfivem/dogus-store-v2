@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOGUS STORE | Premium FiveM Assets</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body oncontextmenu="return false;">
+
+    <nav class="navbar">
+        <div class="logo">DOGUS <span>STORE</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#shop">Shop</a></li>
+            <li><a href="#partnership">Partners</a></li>
+            <li><a href="#join">Join Team</a></li>
+            <li><a href="#support">Support</a></li>
+        </ul>
+        <div class="nav-auth">
+            <button class="btn-login" onclick="toggleModal('loginModal')">Login</button>
+        </div>
+    </nav>
+
+    <header class="hero" id="home">
+        <div class="hero-content">
+            <h1>PREMIUM FIVEM ASSETS</h1>
+            <p>Elevate your RP experience with custom Peds, Scripts, and Maps.</p>
+            <div class="hero-btns">
+                <a href="#shop" class="btn-primary">Browse Store</a>
+                <a href="https://discord.gg/4bvUap8YxH" target="_blank" class="btn-secondary">Join Discord</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="promo-bar">
+        🔥 USE CODE "DOGUS" FOR 10% OFF VIA DISCORD TICKETS! 🔥
+    </div>
+
+    <section class="shop-container" id="shop">
+        <div class="section-title">
+            <h2>Marketplace</h2>
+            <div class="filter-bar">
+                <input type="text" id="searchBar" placeholder="Search assets..." onkeyup="filterProducts()">
+                <select id="categoryFilter" onchange="filterProducts()">
+                    <option value="all">All Categories</option>
+                    <option value="peds">Custom Peds</option>
+                    <option value="vehicles">Vehicles</option>
+                    <option value="scripts">Scripts</option>
+                    <option value="maps">Maps/MLO</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+            </div>
+    </section>
+
+    <section class="partnership" id="partnership">
+        <h2>Official Partners</h2>
+        <div class="partner-card">
+            <img src="https://via.placeholder.com/100" alt="Titik Nol">
+            <h3>TITIK NOL ROLEPLAY</h3>
+            <p>Official partner in FiveM roleplay community. Providing the best infrastructure for high-tier RP.</p>
+        </div>
+    </section>
+
+    <section class="join-team" id="join">
+        <h2>Join Our Team</h2>
+        <div class="join-grid">
+            <div class="join-card">
+                <h3>Investor</h3>
+                <p>Support the growth of Dogus Store.</p>
+                <a href="https://discord.gg/4bvUap8YxH" class="btn-small">Apply</a>
+            </div>
+            <div class="join-card">
+                <h3>Developer</h3>
+                <p>Help us create custom scripts/assets.</p>
+                <a href="https://discord.gg/4bvUap8YxH" class="btn-small">Apply</a>
+            </div>
+            <div class="join-card">
+                <h3>Staff</h3>
+                <p>Moderate and help the community.</p>
+                <a href="https://discord.gg/4bvUap8YxH" class="btn-small">Apply</a>
+            </div>
+        </div>
+    </section>
+
+    <div class="security-notice">
+        <p><i class="fas fa-shield-alt"></i> <strong>Security:</strong> All purchases are handled manually via Discord to prevent fraud. Only trust <span>giolk.xx</span>.</p>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 DOGUS STORE. Managed by <strong>giolk.xx</strong></p>
+            <div class="socials">
+                <a href="https://discord.gg/4bvUap8YxH"><i class="fab fa-discord"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="toggleModal('loginModal')">&times;</span>
+            <h3>Client Login</h3>
+            <input type="text" placeholder="Username">
+            <input type="password" placeholder="Password">
+            <button class="btn-primary">Login</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
